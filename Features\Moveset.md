@@ -1,1 +1,1 @@
-asd
+Each Character has three moves with possible ascension up to six levels. Moves have cool-downs. Moves can hit one, two, or all targets. Moves has types. 
