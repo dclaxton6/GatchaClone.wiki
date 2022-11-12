@@ -1,1 +1,1 @@
-a
+The party gains the same exp regardless of current level. Exp is set based on current stage.
